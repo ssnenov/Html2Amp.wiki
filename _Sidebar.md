@@ -2,7 +2,7 @@
 
 
 ***
-## [Contributors](../Contribution)
+## [Contributors](Contribution)
 Reporting bugs
 Suggesting features
 Contributing code
