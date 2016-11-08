@@ -1,4 +1,4 @@
-[Home](/html2amp/wiki)
+[Home](wiki)
 
 
 ***
