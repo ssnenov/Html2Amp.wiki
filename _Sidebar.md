@@ -3,7 +3,7 @@
 [Builds](builds)
 
 ***
-## [Contributors](Contribution)
+## [Contribution](Contribution)
 Reporting bugs
 
 Suggesting features
